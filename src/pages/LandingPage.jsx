@@ -61,16 +61,16 @@ function LandingPage() {
           <div className="space-y-8">
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
               <p className="inline-flex rounded-full border border-emerald-500/20 bg-emerald-500/10 px-4 py-2 text-sm font-medium text-emerald-200">
-                Future workforce powered by teen talent
+                Frontend Developer • AI/ML Student
               </p>
             </motion.div>
 
             <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}>
               <h1 className="max-w-3xl text-5xl font-semibold leading-tight tracking-[-0.04em] text-white sm:text-6xl">
-                Empowering Teen Talent For The Future Workforce
+                Building polished frontend experiences for startups
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl">
-                Connect companies with highly motivated student creators, developers, and digital innovators.
+                I'm Aditya — a frontend developer and AI/ML student (BTech CSE, AI/ML). I design responsive React interfaces and AI-assisted dashboards for modern startups.
               </p>
             </motion.div>
 
@@ -79,32 +79,32 @@ function LandingPage() {
                 to="/dashboard"
                 className="inline-flex items-center justify-center rounded-full bg-emerald-500 px-8 py-4 text-sm font-semibold text-slate-950 shadow-xl shadow-emerald-500/20 transition duration-300 hover:-translate-y-0.5 hover:bg-emerald-400"
               >
-                Hire Talent
+                View My Work
               </Link>
               <a
                 href="#creators"
                 className="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-8 py-4 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:border-emerald-500/30 hover:text-emerald-300"
               >
-                Explore Creators
+                Explore My Work
               </a>
             </motion.div>
 
             <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.3 }} className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
               <div className="glass-card rounded-[28px] border border-white/10 p-6 shadow-glass">
-                <p className="text-3xl font-semibold text-emerald-300">95%</p>
-                <p className="mt-3 text-sm text-slate-400">Satisfaction across fast deployment projects</p>
-              </div>
-              <div className="glass-card rounded-[28px] border border-white/10 p-6 shadow-glass">
-                <p className="text-3xl font-semibold text-emerald-300">300+</p>
-                <p className="mt-3 text-sm text-slate-400">Student creators matched with ambitious teams</p>
-              </div>
-              <div className="glass-card rounded-[28px] border border-white/10 p-6 shadow-glass">
-                <p className="text-3xl font-semibold text-emerald-300">24h</p>
-                <p className="mt-3 text-sm text-slate-400">Rapid talent connection and team onboarding</p>
+                <p className="text-3xl font-semibold text-emerald-300">6</p>
+                <p className="mt-3 text-sm text-slate-400">Active projects across web and UI work</p>
               </div>
               <div className="glass-card rounded-[28px] border border-white/10 p-6 shadow-glass">
                 <p className="text-3xl font-semibold text-emerald-300">4.9/5</p>
-                <p className="mt-3 text-sm text-slate-400">Average rating from hiring managers</p>
+                <p className="mt-3 text-sm text-slate-400">Client satisfaction on recent engagements</p>
+              </div>
+              <div className="glass-card rounded-[28px] border border-white/10 p-6 shadow-glass">
+                <p className="text-3xl font-semibold text-emerald-300">98%</p>
+                <p className="mt-3 text-sm text-slate-400">Average response rate for client messages</p>
+              </div>
+              <div className="glass-card rounded-[28px] border border-white/10 p-6 shadow-glass">
+                <p className="text-3xl font-semibold text-emerald-300">92%</p>
+                <p className="mt-3 text-sm text-slate-400">Project completion rate for delivered work</p>
               </div>
             </motion.div>
           </div>
@@ -120,13 +120,13 @@ function LandingPage() {
               <div className="space-y-4 rounded-[32px] border border-white/10 bg-slate-950/80 p-6 shadow-inner">
                 <div className="flex items-center justify-between gap-4">
                   <div>
-                    <p className="text-sm uppercase tracking-[0.28em] text-slate-400">Talent spotlight</p>
-                    <h2 className="mt-2 text-3xl font-semibold text-white">Senior teen creators</h2>
+                    <p className="text-sm uppercase tracking-[0.28em] text-slate-400">Creator spotlight</p>
+                    <h2 className="mt-2 text-3xl font-semibold text-white">Aditya — Frontend Developer & AI/ML Student</h2>
                   </div>
-                  <span className="rounded-full bg-emerald-500/15 px-4 py-2 text-sm text-emerald-300">Studio-ready</span>
+                  <span className="rounded-full bg-emerald-500/15 px-4 py-2 text-sm text-emerald-300">Frontend · AI</span>
                 </div>
                 <div className="grid gap-3 sm:grid-cols-2">
-                  {['Artist Labs', 'Nova Labs', 'Pulse', 'SparkNote'].map((name) => (
+                  {['LaunchPad', 'EduConnect', 'Pulse', 'Portfolio'].map((name) => (
                     <div key={name} className="rounded-3xl bg-slate-900/90 p-4 text-sm text-slate-300 shadow-inner">
                       {name}
                     </div>
@@ -178,7 +178,7 @@ function LandingPage() {
           </div>
         </section>
 
-        <section className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+        <section className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center" id="creators">
           <div className="space-y-6">
             <p className="text-sm uppercase tracking-[0.28em] text-emerald-300/90">Creative categories</p>
             <h2 className="text-4xl font-semibold text-white">Teen Talent Categories</h2>

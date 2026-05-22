@@ -6,8 +6,8 @@ import { Menu, X } from 'lucide-react';
 const navItems = [
   { label: 'Home', path: '/' },
   { label: 'Dashboard', path: '/dashboard' },
-  { label: 'Features', path: '#features' },
-  { label: 'Creators', path: '#creators' }
+  { label: 'Features', path: '/#features', anchor: true },
+  { label: 'Creators', path: '/#creators', anchor: true }
 ];
 
 function Navbar() {
@@ -24,17 +24,23 @@ function Navbar() {
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
-          {navItems.map((item) => (
-            <NavLink
-              key={item.label}
-              to={item.path}
-              className={({ isActive }) =>
-                `text-sm font-medium transition hover:text-emerald-300 ${isActive ? 'text-emerald-300' : 'text-slate-300'}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
+          {navItems.map((item) =>
+            item.anchor ? (
+              <a key={item.label} href={item.path} className="text-sm font-medium transition hover:text-emerald-300 text-slate-300">
+                {item.label}
+              </a>
+            ) : (
+              <NavLink
+                key={item.label}
+                to={item.path}
+                className={({ isActive }) =>
+                  `text-sm font-medium transition hover:text-emerald-300 ${isActive ? 'text-emerald-300' : 'text-slate-300'}`
+                }
+              >
+                {item.label}
+              </NavLink>
+            )
+          )}
         </nav>
 
         <div className="hidden items-center gap-3 md:flex">
@@ -65,16 +71,27 @@ function Navbar() {
             className="border-t border-white/10 bg-slate-950/95 px-6 pb-5 md:hidden"
           >
             <div className="space-y-3 pt-4">
-              {navItems.map((item) => (
-                <Link
-                  key={item.label}
-                  to={item.path}
-                  onClick={() => setOpen(false)}
-                  className="block rounded-2xl px-4 py-3 text-sm font-medium text-slate-100 transition hover:bg-white/5 hover:text-emerald-300"
-                >
-                  {item.label}
-                </Link>
-              ))}
+              {navItems.map((item) =>
+                item.anchor ? (
+                  <a
+                    key={item.label}
+                    href={item.path}
+                    onClick={() => setOpen(false)}
+                    className="block rounded-2xl px-4 py-3 text-sm font-medium text-slate-100 transition hover:bg-white/5 hover:text-emerald-300"
+                  >
+                    {item.label}
+                  </a>
+                ) : (
+                  <Link
+                    key={item.label}
+                    to={item.path}
+                    onClick={() => setOpen(false)}
+                    className="block rounded-2xl px-4 py-3 text-sm font-medium text-slate-100 transition hover:bg-white/5 hover:text-emerald-300"
+                  >
+                    {item.label}
+                  </Link>
+                )
+              )}
               <Link
                 to="/dashboard"
                 onClick={() => setOpen(false)}
