@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08101f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="900" cy="120" r="120" fill="url(#accent)" opacity="0.4" />
+  <circle cx="260" cy="520" r="120" fill="#0f172a" opacity="0.8" />
+  <circle cx="1100" cy="520" r="100" fill="#22c55e" opacity="0.15" />
+  <text x="80" y="180" font-family="Inter, sans-serif" font-size="64" fill="#ffffff" font-weight="800">Funngro</text>
+  <text x="80" y="260" font-family="Inter, sans-serif" font-size="36" fill="#cbd5e1">Empowering Teen Talent for the Future Workforce</text>
+  <rect x="80" y="320" width="420" height="70" rx="24" fill="#0f172a" opacity="0.85" />
+  <text x="100" y="372" font-family="Inter, sans-serif" font-size="28" fill="#22c55e">Modern SaaS platform for youth creators</text>
+</svg>
